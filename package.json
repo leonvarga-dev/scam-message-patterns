@@ -1,0 +1,33 @@
+{
+  "name": "scam-message-patterns",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT dataset and local CLI for flagging common SMS, email, and phone-script consumer scam red flags without uploading user messages.",
+  "type": "module",
+  "main": "./src/detector.mjs",
+  "bin": {
+    "scam-message-patterns": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "phishing",
+    "scam-detection",
+    "smishing",
+    "consumer-safety",
+    "privacy",
+    "offline",
+    "dataset",
+    "security"
+  ],
+  "author": "Leon Varga",
+  "license": "MIT",
+  "homepage": "https://surewell.app/tools/scam-checker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leonvarga-dev/scam-message-patterns.git"
+  }
+}

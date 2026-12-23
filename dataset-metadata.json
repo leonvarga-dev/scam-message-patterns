@@ -1,0 +1,17 @@
+{
+  "title": "Consumer Scam & Smishing Message Red-Flag Patterns",
+  "id": "leonvarga/consumer-scam-message-red-flag-patterns",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "cybersecurity",
+    "phishing",
+    "nlp",
+    "consumer safety",
+    "fraud detection"
+  ],
+  "description": "Structured open catalog of 20 documented consumer SMS, email, and phone-script scam red flags (postal/toll smishing, bank impersonation, grandparent emergencies, gift-card/crypto coercion, OTP theft, remote-access scams) with plain-language explanations and safe actions. Companion interactive browser checker (100% local, zero signup): https://surewell.app/tools/scam-checker"
+}
